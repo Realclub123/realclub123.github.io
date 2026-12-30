@@ -2306,6 +2306,328 @@
       }
     }
 
+    .reveal-row-hurlingham {
+      background: linear-gradient(125deg, rgba(128, 24, 36, 0.16) 0%, rgba(20, 17, 16, 0.72) 55%, rgba(15, 14, 13, 0.35) 100%);
+      border-bottom-color: rgba(168, 42, 56, 0.28);
+    }
+
+    .reveal-row-hurlingham::before {
+      background: linear-gradient(180deg, #B32939 0%, var(--champagne) 100%);
+    }
+
+    .reveal-row-hurlingham:hover,
+    .reveal-row-hurlingham:focus-visible {
+      background: linear-gradient(125deg, rgba(146, 28, 42, 0.24) 0%, rgba(26, 22, 20, 0.84) 60%, rgba(15, 14, 13, 0.5) 100%);
+    }
+
+    .sede-hurlingham-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      border: 1px solid rgba(179, 41, 57, 0.42);
+      background: #0B0A0A;
+      margin-bottom: 4px;
+      flex-shrink: 0;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    .sede-hurlingham-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 78% center;
+    }
+
+    .sede-pill-bordeaux {
+      background: rgba(146, 28, 42, 0.28);
+      border-color: rgba(196, 56, 72, 0.55);
+      color: #FADCE0;
+      font-weight: 700;
+    }
+
+    .sede-actions-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      align-self: flex-start;
+    }
+
+    .sede-btn-maps {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 10px 16px;
+      border: 1px solid rgba(201, 168, 130, 0.34);
+      border-radius: var(--radius-sm);
+      background: rgba(15, 14, 13, 0.68);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--champagne-light);
+      white-space: nowrap;
+      transition: background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease;
+    }
+
+    .sede-btn-maps:hover {
+      border-color: var(--champagne);
+      background: rgba(201, 168, 130, 0.14);
+      color: var(--champagne-pale);
+    }
+
+    .sede-action-bordeaux {
+      border-color: rgba(196, 56, 72, 0.62);
+      background: linear-gradient(135deg, #8B1D2B 0%, #68131E 100%);
+      color: #FFF5F6;
+    }
+
+    .reveal-row-hurlingham:hover .sede-action-bordeaux,
+    .sede-action-bordeaux:hover {
+      background: linear-gradient(135deg, #A72435 0%, #7E1825 100%);
+      border-color: #D24B5B;
+      color: #FFFFFF;
+      transform: translateX(2px);
+    }
+
+    @media (min-width: 768px) {
+      .reveal-row-hurlingham {
+        gap: 22px;
+      }
+      .sede-hurlingham-thumb {
+        width: 220px;
+        height: 142px;
+        aspect-ratio: auto;
+        margin-bottom: 0;
+      }
+      .sede-actions-group {
+        align-self: center;
+        justify-content: flex-end;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .sede-actions-group {
+        width: 100%;
+        flex-direction: column;
+      }
+      .sede-btn-maps,
+      .sede-actions-group .sede-action {
+        width: 100%;
+        min-height: 44px;
+        justify-content: center;
+      }
+    }
+
+    .modal-panel-bienestar {
+      max-width: 540px;
+      background: #FAF6EE;
+      color: #141210;
+      border: 1px solid rgba(138, 106, 71, 0.38);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.58);
+      padding: 28px 24px 24px;
+    }
+
+    .modal-panel-bienestar .modal-close {
+      border-color: rgba(138, 106, 71, 0.32);
+      color: #5C4934;
+      background: #FFFFFF;
+      width: 38px;
+      height: 38px;
+      font-size: 17px;
+    }
+
+    .modal-panel-bienestar .modal-close:hover {
+      background: #EFE6D8;
+      border-color: #8A6A47;
+      color: #141210;
+    }
+
+    .modal-panel-bienestar .modal-kicker {
+      color: #8A6A47;
+      font-size: 11px;
+    }
+
+    .modal-panel-bienestar .modal-title {
+      color: #141210;
+      font-size: clamp(1.65rem, 4.5vw, 1.95rem);
+      margin-bottom: 8px;
+    }
+
+    .modal-panel-bienestar .modal-sub {
+      color: #4A423A;
+      font-size: 15px;
+      line-height: 1.55;
+      margin-bottom: 16px;
+    }
+
+    .turnos-info-box {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      padding: 14px 16px;
+      background: #FFFFFF;
+      border: 1px solid rgba(138, 106, 71, 0.26);
+      border-left: 3px solid #8A6A47;
+      border-radius: var(--radius-sm);
+      margin-bottom: 18px;
+      font-size: 14.5px;
+      color: #2B2622;
+      line-height: 1.45;
+    }
+
+    .turnos-info-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: baseline;
+    }
+
+    .turnos-info-row strong {
+      color: #141210;
+      font-weight: 700;
+    }
+
+    .turnos-block {
+      margin-bottom: 16px;
+    }
+
+    .turnos-block-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6E5335;
+      margin-bottom: 9px;
+    }
+
+    .turnos-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+    }
+
+    @media (min-width: 480px) {
+      .turnos-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .turno-chip {
+      min-height: 48px;
+      padding: 10px 8px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid rgba(138, 106, 71, 0.34);
+      background: #FFFFFF;
+      color: #181512;
+      font-size: 15.5px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .turno-chip:hover {
+      border-color: #8A6A47;
+      background: #F4ECE0;
+    }
+
+    .turno-chip[aria-pressed="true"] {
+      background: #1B1815;
+      border-color: #8A6A47;
+      color: #FAF6EE;
+      box-shadow: 0 6px 16px rgba(20, 18, 16, 0.2);
+    }
+
+    .turno-chip[aria-pressed="true"]::before {
+      content: '✓';
+      color: #DFC19C;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .freq-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 460px) {
+      .freq-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .freq-chip {
+      min-height: 46px;
+      padding: 10px 10px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid rgba(138, 106, 71, 0.32);
+      background: #FFFFFF;
+      color: #24201C;
+      font-size: 14px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    }
+
+    .freq-chip:hover {
+      border-color: #8A6A47;
+      background: #F4ECE0;
+    }
+
+    .freq-chip[aria-pressed="true"] {
+      background: #8A6A47;
+      border-color: #725638;
+      color: #FFFFFF;
+    }
+
+    .freq-chip[aria-pressed="true"]::before {
+      content: '✓';
+      font-weight: 700;
+    }
+
+    .turnos-selection-summary {
+      padding: 11px 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(138, 106, 71, 0.11);
+      border: 1px solid rgba(138, 106, 71, 0.25);
+      font-size: 14px;
+      color: #2B251F;
+      margin-bottom: 14px;
+      line-height: 1.45;
+    }
+
+    .btn-turnos-wa {
+      width: 100%;
+      min-height: 52px;
+      background: #141210;
+      border: 1px solid #141210;
+      color: #FAF6EE;
+      font-size: 12.5px;
+      letter-spacing: 0.13em;
+      padding: 14px 18px;
+      white-space: normal;
+      text-align: center;
+      line-height: 1.35;
+    }
+
+    .btn-turnos-wa:hover {
+      background: #7A5C3C;
+      border-color: #7A5C3C;
+      color: #FFFFFF;
+      transform: translateY(-1px);
+    }
+
     /* Samsung A17 y móviles 360–430px */
     @media (max-width: 480px) {
       :root {
@@ -2714,15 +3036,49 @@
             <span class="sede-action">Consultar →</span>
           </div>
 
-          <!-- 03 Victoria (SIN foto en hover preview por indicación del cliente) -->
+          <!-- 03 Hurlingham -->
+          <div class="reveal-row reveal-row-hurlingham" role="button" tabindex="0"
+               data-img="assets/sede-hurlingham.jpg"
+               data-caption="Real Club – Hurlingham · Manuel A. Ocampo 1145"
+               data-pos="78% center"
+               onclick="openHurlinghamWhatsApp()"
+               onkeydown="handleHurlinghamRowKey(event)">
+            <div class="sede-hurlingham-thumb">
+              <img src="assets/sede-hurlingham.jpg" alt="Fachada de sede Hurlingham en Manuel A. Ocampo 1145" loading="lazy" />
+            </div>
+            <div class="sede-main">
+              <div class="sede-kicker">
+                <span>03 · Musculación y Clases</span>
+                <span class="sede-pill sede-pill-bordeaux">Nueva sede · Próximamente</span>
+              </div>
+              <h3 class="sede-name">Real Club – Hurlingham</h3>
+              <p class="sede-info">Manuel A. Ocampo 1145, B1686 Hurlingham, Provincia de Buenos Aires</p>
+            </div>
+            <div class="sede-actions-group">
+              <a class="sede-btn-maps"
+                 href="https://www.google.com/maps/search/?api=1&amp;query=Manuel+A.+Ocampo+1145%2C+B1686+Hurlingham%2C+Provincia+de+Buenos+Aires"
+                 target="_blank" rel="noopener noreferrer"
+                 onclick="event.stopPropagation()">
+                Cómo llegar ↗
+              </a>
+              <a class="sede-action sede-action-bordeaux"
+                 href="https://wa.me/5491127838713?text=Hola%2C%20quiero%20consultar%20informaci%C3%B3n%20sobre%20la%20sede%20Hurlingham%20(Manuel%20A.%20Ocampo%201145)."
+                 target="_blank" rel="noopener noreferrer"
+                 onclick="event.stopPropagation()">
+                Consultar por esta sede →
+              </a>
+            </div>
+          </div>
+
+          <!-- 04 Victoria (SIN foto en hover preview por indicación del cliente) -->
           <div class="reveal-row" role="button" tabindex="0"
                data-img=""
                data-caption=""
-               onclick="openModal('Victoria')"
-               onkeydown="handleRowKey(event, 'Victoria')">
+               onclick="openTurnosModal('')"
+               onkeydown="handleTurnosRowKey(event)">
             <div class="sede-main">
               <div class="sede-kicker">
-                <span>03 · Estudio Wellness</span>
+                <span>04 · Estudio Wellness</span>
                 <span class="sede-pill">San Fernando</span>
               </div>
               <h3 class="sede-name">Espacio Bienestar Victoria</h3>
@@ -2737,7 +3093,7 @@
             <span class="sede-action">Reservar →</span>
           </div>
 
-          <!-- 04 Sala de Musculación -->
+          <!-- 05 Sala de Musculación -->
           <div class="reveal-row" role="button" tabindex="0"
                data-img-key="musculacion"
                data-caption="Sala de Musculación · Equipamiento completo"
@@ -2747,7 +3103,7 @@
             <div class="sede-mobile-thumb"><img data-asset="musculacion" alt="Sala de Musculación" /></div>
             <div class="sede-main">
               <div class="sede-kicker">
-                <span>04 · Equipamiento</span>
+                <span>05 · Equipamiento</span>
                 <span class="sede-pill">Profesores en piso</span>
               </div>
               <h3 class="sede-name">Sala de Musculación</h3>
@@ -2756,7 +3112,7 @@
             <span class="sede-action">Ver sedes →</span>
           </div>
 
-          <!-- 05 Recepción y Salón Principal -->
+          <!-- 06 Recepción y Salón Principal -->
           <div class="reveal-row" role="button" tabindex="0"
                data-img-key="recepcion"
                data-caption="Recepción y Salón Principal"
@@ -2766,7 +3122,7 @@
             <div class="sede-mobile-thumb"><img data-asset="recepcion" alt="Recepción y Salón Principal" style="object-position: center 65%;" /></div>
             <div class="sede-main">
               <div class="sede-kicker">
-                <span>05 · Interior &amp; Recepción</span>
+                <span>06 · Interior &amp; Recepción</span>
                 <span class="sede-pill">Wellhub · SportClub</span>
               </div>
               <h3 class="sede-name">Recepción y Salón Principal</h3>
@@ -2812,7 +3168,7 @@
               <h3>Pilates Reformer</h3>
               <p>Control postural, fuerza de core y alineación articular en camillas Reformer con seguimiento personalizado.</p>
             </div>
-            <button type="button" class="wellness-link" onclick="openModal('Victoria', 'Pilates Reformer')">
+            <button type="button" class="wellness-link" onclick="openTurnosModal('Pilates Reformer')">
               Consultar turnos →
             </button>
           </article>
@@ -2828,7 +3184,7 @@
               <h3>Yoga Integral</h3>
               <p>Respiración consciente, flexibilidad progresiva y equilibrio físico-mental para reconectar con tu cuerpo.</p>
             </div>
-            <button type="button" class="wellness-link" onclick="openModal('Victoria', 'Yoga Integral')">
+            <button type="button" class="wellness-link" onclick="openTurnosModal('Yoga Integral')">
               Consultar turnos →
             </button>
           </article>
@@ -2844,7 +3200,7 @@
               <h3>Stretching</h3>
               <p>Elongación profunda guiada para liberar tensiones, ganar movilidad articular y prevenir sobrecargas musculares.</p>
             </div>
-            <button type="button" class="wellness-link" onclick="openModal('Victoria', 'Stretching')">
+            <button type="button" class="wellness-link" onclick="openTurnosModal('Stretching')">
               Consultar turnos →
             </button>
           </article>
@@ -2860,7 +3216,7 @@
               <h3>Adultos Mayores</h3>
               <p>Rehabilitación funcional, fuerza segura, equilibrio y autonomía acompañada a cada ritmo.</p>
             </div>
-            <button type="button" class="wellness-link" onclick="openModal('Victoria', 'Adultos Mayores')">
+            <button type="button" class="wellness-link" onclick="openTurnosModal('Adultos Mayores')">
               Consultar turnos →
             </button>
           </article>
@@ -2868,7 +3224,7 @@
 
         <div class="bienestar-footer">
           <span>Seguí las novedades y horarios del estudio en <a class="ig-light" href="https://www.instagram.com/ironsport.gym/" target="_blank" rel="noopener noreferrer">@ironsport.gym</a></span>
-          <button type="button" class="btn btn-dark" onclick="openModal('Victoria')">
+          <button type="button" class="btn btn-dark" onclick="openTurnosModal('')">
             Reservar turno en Victoria
           </button>
         </div>
@@ -3178,6 +3534,7 @@
           <ul class="footer-list">
             <li><strong>Virreyes:</strong> García Mansilla 2112 (San Fernando)</li>
             <li><strong>Villa Adelina:</strong> Av. Bernardo Ader 3827 (Vicente López)</li>
+            <li><strong>Hurlingham:</strong> Manuel A. Ocampo 1145 (Próximamente)</li>
             <li><strong>Victoria:</strong> Lanusse 818 (San Fernando)</li>
           </ul>
         </div>
@@ -3283,6 +3640,7 @@
           <select id="modalSede" class="form-control" onchange="updateSedeSummary()">
             <option value="Virreyes">Sede Virreyes (García Mansilla 2112)</option>
             <option value="Villa Adelina">Sede Villa Adelina (Av. Bernardo Ader 3827)</option>
+            <option value="Hurlingham">Real Club – Hurlingham (Manuel A. Ocampo 1145)</option>
             <option value="Victoria">Espacio Bienestar Victoria (Lanusse 818)</option>
           </select>
         </div>
@@ -3310,6 +3668,59 @@
           Recordá que no contamos con día de prueba · Promociones solo en efectivo.
         </p>
       </form>
+    </div>
+  </div>
+
+  <div id="turnosModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="turnosModalTitle" onclick="closeTurnosModal()">
+    <div class="modal-panel modal-panel-bienestar" onclick="event.stopPropagation()">
+      <button type="button" class="modal-close" aria-label="Cerrar horarios" onclick="closeTurnosModal()">✕</button>
+      <p id="turnosModalKicker" class="modal-kicker">Espacio Bienestar · Lanusse 818, Victoria</p>
+      <h3 id="turnosModalTitle" class="modal-title">Horarios disponibles</h3>
+      <p class="modal-sub">Seleccioná el horario que te interesa para consultar disponibilidad por WhatsApp.</p>
+
+      <div class="turnos-info-box">
+        <div class="turnos-info-row"><strong>Días:</strong> <span>Lunes a viernes</span></div>
+        <div class="turnos-info-row"><strong>Franjas:</strong> <span>Turnos fijos de 1 hora (de 8:00 a 12:00 hs y de 13:00 a 17:00 hs)</span></div>
+        <div class="turnos-info-row"><strong>Modalidad:</strong> <span>Cupos reducidos de hasta 3 personas por turno</span></div>
+      </div>
+
+      <div class="turnos-block">
+        <span class="turnos-block-label">Mañana · 8:00 a 12:00 hs</span>
+        <div class="turnos-grid" role="group" aria-label="Horarios de mañana">
+          <button type="button" class="turno-chip" data-slot="08:00 hs" aria-pressed="false" onclick="toggleTurnoSlot(this)">08:00 hs</button>
+          <button type="button" class="turno-chip" data-slot="09:00 hs" aria-pressed="false" onclick="toggleTurnoSlot(this)">09:00 hs</button>
+          <button type="button" class="turno-chip" data-slot="10:00 hs" aria-pressed="false" onclick="toggleTurnoSlot(this)">10:00 hs</button>
+          <button type="button" class="turno-chip" data-slot="11:00 hs" aria-pressed="false" onclick="toggleTurnoSlot(this)">11:00 hs</button>
+        </div>
+      </div>
+
+      <div class="turnos-block">
+        <span class="turnos-block-label">Tarde · 13:00 a 17:00 hs</span>
+        <div class="turnos-grid" role="group" aria-label="Horarios de tarde">
+          <button type="button" class="turno-chip" data-slot="13:00 hs" aria-pressed="false" onclick="toggleTurnoSlot(this)">13:00 hs</button>
+          <button type="button" class="turno-chip" data-slot="14:00 hs" aria-pressed="false" onclick="toggleTurnoSlot(this)">14:00 hs</button>
+          <button type="button" class="turno-chip" data-slot="15:00 hs" aria-pressed="false" onclick="toggleTurnoSlot(this)">15:00 hs</button>
+          <button type="button" class="turno-chip" data-slot="16:00 hs" aria-pressed="false" onclick="toggleTurnoSlot(this)">16:00 hs</button>
+        </div>
+      </div>
+
+      <div class="turnos-block">
+        <span class="turnos-block-label">Frecuencia semanal (opcional)</span>
+        <div class="freq-grid" role="group" aria-label="Frecuencia deseada">
+          <button type="button" class="freq-chip" data-freq="1 vez por semana" aria-pressed="false" onclick="toggleTurnoFreq(this)">1 vez por semana</button>
+          <button type="button" class="freq-chip" data-freq="2 veces por semana" aria-pressed="false" onclick="toggleTurnoFreq(this)">2 veces por semana</button>
+          <button type="button" class="freq-chip" data-freq="3 veces por semana" aria-pressed="false" onclick="toggleTurnoFreq(this)">3 veces por semana</button>
+        </div>
+      </div>
+
+      <div id="turnosSelectionSummary" class="turnos-selection-summary" aria-live="polite">
+        Podés elegir un horario arriba o tocar el botón para consultar disponibilidad general.
+      </div>
+
+      <button type="button" id="turnosWaBtn" class="btn btn-turnos-wa" onclick="sendTurnosWhatsApp()">
+        <span id="turnosWaBtnLabel">Consultar disponibilidad por WhatsApp</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </button>
     </div>
   </div>
 
@@ -3388,6 +3799,12 @@
           address: 'Av. Bernardo Ader 3827',
           displayPhone: '+54 9 11 7114-9304',
           waPhone: '5491171149304'
+        },
+        'Hurlingham': {
+          title: 'Real Club – Hurlingham (Próximamente)',
+          address: 'Manuel A. Ocampo 1145, B1686 Hurlingham',
+          displayPhone: '+54 9 11 2783-8713 (Canal principal)',
+          waPhone: '5491127838713'
         },
         'Victoria': {
           title: 'Espacio Bienestar Victoria · San Fernando',
@@ -3734,8 +4151,18 @@
       }
 
       /* ---------------- MODALES ---------------- */
+      const turnosModal = document.getElementById('turnosModal');
+      const turnosModalKicker = document.getElementById('turnosModalKicker');
+      const turnosSelectionSummary = document.getElementById('turnosSelectionSummary');
+      const turnosWaBtnLabel = document.getElementById('turnosWaBtnLabel');
+      let selectedTurnoSlot = '';
+      let selectedTurnoFreq = '';
+      let selectedTurnoActivity = '';
+
       function syncBodyLock() {
-        var anyOpen = cartModal.classList.contains('open') || waModal.classList.contains('open');
+        var anyOpen = cartModal.classList.contains('open') ||
+                      waModal.classList.contains('open') ||
+                      (turnosModal && turnosModal.classList.contains('open'));
         document.body.classList.toggle('modal-open', anyOpen);
       }
 
@@ -3743,6 +4170,7 @@
         hoverPreview.classList.remove('show');
         renderCartState();
         waModal.classList.remove('open');
+        if (turnosModal) turnosModal.classList.remove('open');
         cartModal.classList.add('open');
         syncBodyLock();
       };
@@ -3762,6 +4190,7 @@
       window.openModal = function openModal(sede, motivo) {
         hoverPreview.classList.remove('show');
         cartModal.classList.remove('open');
+        if (turnosModal) turnosModal.classList.remove('open');
         var select = document.getElementById('modalSede');
         select.value = sedesInfo[sede] ? sede : 'Virreyes';
         updateSedeSummary();
@@ -3783,6 +4212,107 @@
           e.preventDefault();
           openModal(sede);
         }
+      };
+
+      window.openHurlinghamWhatsApp = function openHurlinghamWhatsApp() {
+        var msg = 'Hola, quiero consultar información sobre la sede Hurlingham (Manuel A. Ocampo 1145).';
+        var phone = sedesInfo['Hurlingham'].waPhone;
+        window.open('https://wa.me/' + phone + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+      };
+
+      window.handleHurlinghamRowKey = function handleHurlinghamRowKey(e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openHurlinghamWhatsApp();
+        }
+      };
+
+      function refreshTurnosUI() {
+        if (!turnosModal) return;
+        turnosModal.querySelectorAll('.turno-chip').forEach(function (btn) {
+          var active = btn.getAttribute('data-slot') === selectedTurnoSlot;
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        turnosModal.querySelectorAll('.freq-chip').forEach(function (btn) {
+          var active = btn.getAttribute('data-freq') === selectedTurnoFreq;
+          btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+
+        var parts = [];
+        if (selectedTurnoActivity) parts.push(selectedTurnoActivity);
+        if (selectedTurnoSlot) parts.push('Horario ' + selectedTurnoSlot);
+        if (selectedTurnoFreq) parts.push(selectedTurnoFreq);
+
+        if (selectedTurnoSlot || selectedTurnoFreq) {
+          turnosSelectionSummary.innerHTML = '<strong>Tu selección:</strong> ' + parts.join(' · ');
+        } else if (selectedTurnoActivity) {
+          turnosSelectionSummary.innerHTML = '<strong>Actividad:</strong> ' + selectedTurnoActivity + ' · Podés elegir un horario arriba o consultar disponibilidad general.';
+        } else {
+          turnosSelectionSummary.textContent = 'Podés elegir un horario arriba o tocar el botón para consultar disponibilidad general.';
+        }
+
+        turnosWaBtnLabel.textContent = selectedTurnoSlot
+          ? 'Reservar este turno por WhatsApp'
+          : 'Consultar disponibilidad por WhatsApp';
+      }
+
+      window.openTurnosModal = function openTurnosModal(activity) {
+        if (!turnosModal) return;
+        hoverPreview.classList.remove('show');
+        cartModal.classList.remove('open');
+        waModal.classList.remove('open');
+        selectedTurnoActivity = activity || '';
+        turnosModalKicker.textContent = selectedTurnoActivity
+          ? 'Espacio Bienestar · ' + selectedTurnoActivity + ' (Lanusse 818, Victoria)'
+          : 'Espacio Bienestar · Lanusse 818, Victoria';
+        refreshTurnosUI();
+        turnosModal.classList.add('open');
+        syncBodyLock();
+      };
+
+      window.closeTurnosModal = function closeTurnosModal() {
+        if (!turnosModal) return;
+        turnosModal.classList.remove('open');
+        syncBodyLock();
+      };
+
+      window.handleTurnosRowKey = function handleTurnosRowKey(e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openTurnosModal('');
+        }
+      };
+
+      window.toggleTurnoSlot = function toggleTurnoSlot(btn) {
+        var slot = btn.getAttribute('data-slot') || '';
+        selectedTurnoSlot = (selectedTurnoSlot === slot) ? '' : slot;
+        refreshTurnosUI();
+      };
+
+      window.toggleTurnoFreq = function toggleTurnoFreq(btn) {
+        var freq = btn.getAttribute('data-freq') || '';
+        selectedTurnoFreq = (selectedTurnoFreq === freq) ? '' : freq;
+        refreshTurnosUI();
+      };
+
+      window.sendTurnosWhatsApp = function sendTurnosWhatsApp() {
+        var victoriaPhone = sedesInfo['Victoria'].waPhone;
+        var actPart = selectedTurnoActivity ? (' para ' + selectedTurnoActivity) : '';
+        var msg = '';
+
+        if (selectedTurnoSlot) {
+          msg = 'Hola, quiero consultar disponibilidad y reservar turno en Espacio Bienestar (Lanusse 818, Victoria)' +
+            actPart + ' en el horario de ' + selectedTurnoSlot +
+            (selectedTurnoFreq ? (' (' + selectedTurnoFreq + ')') : '') + '.';
+        } else {
+          msg = 'Hola, quiero consultar disponibilidad de turnos para Espacio Bienestar en Victoria (Lanusse 818)' +
+            actPart +
+            (selectedTurnoFreq ? (' (' + selectedTurnoFreq + ')') : '') + '.';
+        }
+
+        window.open('https://wa.me/' + victoriaPhone + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+        closeTurnosModal();
+        showToast('Abriendo WhatsApp de Espacio Bienestar Victoria');
       };
 
       window.sendWhatsApp = function sendWhatsApp(e) {
@@ -3824,6 +4354,7 @@
         if (e.key === 'Escape') {
           closeCartModal();
           closeModal();
+          closeTurnosModal();
           closeMobileMenu();
         }
       });
