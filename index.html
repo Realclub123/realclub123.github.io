@@ -11,6 +11,7 @@
   <meta name="theme-color" content="#0F0E0D" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://realclub123.github.io/" />
+  <link rel="prefetch" href="https://realclub123.github.io/espacio-bienestar/" />
   <meta property="og:url" content="https://realclub123.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_AR" />
@@ -1251,12 +1252,439 @@
     }
 
     /* =====================================================================
-       SECCIÓN 02 — ESPACIO BIENESTAR (#F5EFE6)
+       PORTAL EDITORIAL — ESPACIO BIENESTAR (ARENA & DORADO SATINADO)
     ===================================================================== */
+    .nav-link-bienestar {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .nav-badge-new {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 7px;
+      border-radius: var(--radius-pill);
+      background: rgba(201, 166, 104, 0.16);
+      border: 1px solid rgba(201, 166, 104, 0.48);
+      color: #EAD2A8;
+      font-family: var(--font-sans);
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      line-height: 1.3;
+    }
+
+    .mobile-link-bienestar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    /* Tarjeta 04 Victoria en listado oscuro de sedes */
+    .reveal-row-victoria {
+      background: linear-gradient(125deg, rgba(201, 166, 104, 0.11) 0%, rgba(35, 32, 29, 0.85) 55%, rgba(23, 22, 21, 0.55) 100%);
+      border-bottom-color: rgba(201, 177, 132, 0.28);
+      transition: transform 0.26s var(--ease), background-color 0.26s ease, box-shadow 0.26s var(--ease), border-color 0.26s ease;
+    }
+
+    .reveal-row-victoria::before {
+      background: linear-gradient(180deg, #C9A668 0%, #8C6A2E 100%);
+    }
+
+    .reveal-row-victoria:hover,
+    .reveal-row-victoria:focus-visible {
+      background: linear-gradient(125deg, rgba(201, 166, 104, 0.18) 0%, rgba(42, 38, 34, 0.92) 58%, rgba(24, 22, 20, 0.72) 100%);
+      box-shadow: inset 0 0 0 1px rgba(201, 166, 104, 0.36), 0 14px 32px rgba(0, 0, 0, 0.32);
+    }
+
+    .sede-pill-satin {
+      background: rgba(201, 166, 104, 0.16);
+      border-color: rgba(201, 166, 104, 0.48);
+      color: #F0DEC0;
+      font-weight: 600;
+    }
+
+    .victoria-mini-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 6px;
+    }
+
+    .victoria-mini-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(250, 248, 244, 0.06);
+      border: 1px solid rgba(201, 177, 132, 0.26);
+      font-size: 11.5px;
+      color: #E7DDD0;
+    }
+
+    .victoria-mini-chip.price {
+      background: rgba(201, 166, 104, 0.14);
+      border-color: rgba(201, 166, 104, 0.44);
+      color: #F6EAD4;
+      font-weight: 600;
+    }
+
+    .sede-action-satin {
+      border-color: rgba(201, 166, 104, 0.56);
+      background: rgba(201, 166, 104, 0.13);
+      color: #F6EAD4;
+    }
+
+    .sede-action-satin .eb-arrow {
+      display: inline-block;
+      transition: transform 0.24s var(--ease);
+    }
+
+    .reveal-row-victoria:hover .sede-action-satin {
+      background: #C9A668;
+      border-color: #C9A668;
+      color: #171615;
+    }
+
+    .reveal-row-victoria:hover .sede-action-satin .eb-arrow {
+      transform: translateX(4px);
+    }
+
+    /* Sección editorial principal (#bienestar) */
     .section-bienestar {
-      background: var(--cream);
-      color: var(--obsidian);
-      border-bottom: 1px solid var(--hairline-light);
+      --eb-sand-bg: #F2EDE3;
+      --eb-card-bg: #FAF8F4;
+      --eb-surface: #FFFFFF;
+      --eb-aside-bg: #F5EFE3;
+      --eb-ink: #22201E;
+      --eb-body: #4E4942;
+      --eb-muted: #6E675E;
+      --eb-gold: #8C6A2E;
+      --eb-gold-hover: #735521;
+      --eb-gold-border: #C9B184;
+      --eb-gold-soft: #F6EFE0;
+      --eb-border: #E3DBD0;
+
+      position: relative;
+      background:
+        radial-gradient(680px circle at 88% 16%, rgba(201, 177, 132, 0.22), transparent 65%),
+        radial-gradient(540px circle at 10% 86%, rgba(140, 106, 46, 0.09), transparent 65%),
+        var(--eb-sand-bg);
+      color: var(--eb-ink);
+      border-bottom: 1px solid var(--eb-border);
+    }
+
+    .eb-showcase-card {
+      position: relative;
+      display: block;
+      background: var(--eb-card-bg);
+      border: 1px solid var(--eb-gold-border);
+      border-radius: 12px;
+      padding: 30px 24px 26px;
+      box-shadow: 0 16px 40px rgba(34, 32, 30, 0.06);
+      cursor: pointer;
+      overflow: hidden;
+      transition: transform 0.32s var(--ease), box-shadow 0.32s var(--ease), border-color 0.28s ease;
+    }
+
+    .eb-showcase-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      pointer-events: none;
+      background: radial-gradient(540px circle at 85% 20%, rgba(201, 166, 104, 0.14), transparent 68%);
+      opacity: 0;
+      transition: opacity 0.32s ease;
+    }
+
+    .eb-showcase-card:hover,
+    .eb-showcase-card:focus-within {
+      transform: translateY(-4px);
+      border-color: var(--eb-gold);
+      box-shadow:
+        0 24px 54px rgba(140, 106, 46, 0.15),
+        0 0 0 1px rgba(140, 106, 46, 0.32);
+    }
+
+    .eb-showcase-card:hover::before,
+    .eb-showcase-card:focus-within::before {
+      opacity: 1;
+    }
+
+    .eb-topbar {
+      position: relative;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 16px;
+      padding-bottom: 20px;
+      margin-bottom: 26px;
+      border-bottom: 1px solid var(--eb-border);
+    }
+
+    .eb-location-line {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--eb-gold);
+      letter-spacing: 0.04em;
+    }
+
+    .eb-exclusive-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--eb-gold-soft);
+      border: 1px solid var(--eb-gold-border);
+      font-size: 12px;
+      font-weight: 600;
+      color: #5E4519;
+    }
+
+    .eb-exclusive-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--eb-gold);
+    }
+
+    .eb-layout {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 26px;
+      align-items: center;
+    }
+
+    .eb-narrative {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .eb-headline {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(2rem, 4.3vw, 3.05rem);
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      color: var(--eb-ink);
+    }
+
+    .eb-subheadline {
+      display: block;
+      margin-top: 6px;
+      font-family: var(--font-serif);
+      font-size: clamp(1.18rem, 2.2vw, 1.5rem);
+      font-weight: 400;
+      color: var(--eb-gold);
+      line-height: 1.28;
+    }
+
+    .eb-lead {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.62;
+      color: var(--eb-body);
+      max-width: 56ch;
+    }
+
+    .eb-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .eb-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: var(--radius-pill);
+      background: var(--eb-surface);
+      border: 1px solid var(--eb-gold-border);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--eb-ink);
+      box-shadow: 0 3px 10px rgba(34, 32, 30, 0.035);
+      transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s var(--ease);
+    }
+
+    .eb-chip svg {
+      color: var(--eb-gold);
+      flex-shrink: 0;
+    }
+
+    .eb-showcase-card:hover .eb-chip {
+      border-color: rgba(140, 106, 46, 0.55);
+    }
+
+    /* Panel lateral de valores y CTA */
+    .eb-aside {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      padding: 24px 22px;
+      border-radius: 10px;
+      background: var(--eb-surface);
+      border: 1px solid var(--eb-border);
+      box-shadow: 0 10px 26px rgba(34, 32, 30, 0.045);
+    }
+
+    .eb-price-box {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--eb-border);
+    }
+
+    .eb-price-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--eb-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .eb-price-main {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 500;
+      color: var(--eb-ink);
+      line-height: 1.15;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .eb-price-main strong {
+      font-weight: 600;
+      color: var(--eb-ink);
+    }
+
+    .eb-price-cash {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      width: fit-content;
+      margin-top: 2px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--eb-gold-soft);
+      border: 1px solid rgba(201, 177, 132, 0.7);
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #5E4519;
+    }
+
+    .eb-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      min-height: 52px;
+      padding: 15px 22px;
+      border-radius: 8px;
+      background: var(--eb-ink);
+      border: 1px solid var(--eb-ink);
+      color: #FAF8F4;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      box-shadow: 0 10px 24px rgba(34, 32, 30, 0.16);
+      transition: background-color 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease, transform 0.22s var(--ease);
+    }
+
+    .eb-cta-arrow {
+      flex-shrink: 0;
+      transition: transform 0.26s var(--ease);
+    }
+
+    .eb-showcase-card:hover .eb-cta-btn,
+    .eb-cta-btn:hover,
+    .eb-cta-btn:focus-visible {
+      background: var(--eb-gold);
+      border-color: var(--eb-gold);
+      color: #FFFFFF;
+      box-shadow: 0 12px 28px rgba(140, 106, 46, 0.28);
+    }
+
+    .eb-showcase-card:hover .eb-cta-arrow,
+    .eb-cta-btn:hover .eb-cta-arrow,
+    .eb-cta-btn:focus-visible .eb-cta-arrow {
+      transform: translateX(5px);
+    }
+
+    .eb-cta-hint {
+      margin: -6px 0 0;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--eb-muted);
+    }
+
+    .eb-bottom-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+      margin-top: 20px;
+      padding-inline: 4px;
+      font-size: 13px;
+      color: var(--eb-muted);
+    }
+
+    .eb-bottom-bar a.ig-light {
+      color: var(--eb-gold);
+      font-weight: 600;
+      border-bottom: 1px solid rgba(140, 106, 46, 0.42);
+    }
+
+    .eb-bottom-bar a.ig-light:hover {
+      color: var(--eb-gold-hover);
+    }
+
+    @media (min-width: 960px) {
+      .eb-showcase-card {
+        padding: 38px 40px 34px;
+      }
+      .eb-layout {
+        grid-template-columns: 1.32fr 0.88fr;
+        gap: 40px;
+      }
+      .eb-aside {
+        padding: 28px 26px;
+      }
+    }
+
+    /* Velo de transición suave (<=200ms) al entrar a Espacio Bienestar */
+    .eb-exit-veil {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: #FAF8F4;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.19s ease-out;
+    }
+
+    .eb-exit-veil.dark {
+      background: #171615;
+    }
+
+    .eb-exit-veil.active {
+      opacity: 1;
+      pointer-events: auto;
     }
 
     .section-bienestar .section-title {
@@ -2810,7 +3238,7 @@
 
       <nav class="desktop-nav" aria-label="Navegación principal">
         <a href="#sedes">Sedes</a>
-        <a href="#bienestar">Bienestar</a>
+        <a href="#bienestar" class="nav-link-bienestar">Espacio Bienestar <span class="nav-badge-new">Nuevo</span></a>
         <a href="#planes">Abonos</a>
         <a href="#preguntas">Preguntas</a>
       </nav>
@@ -2834,7 +3262,7 @@
     <div id="mobileDrawer" class="mobile-drawer">
       <nav class="mobile-drawer-nav" aria-label="Navegación móvil">
         <a href="#sedes" onclick="closeMobileMenu()">Sedes e Instalaciones</a>
-        <a href="#bienestar" onclick="closeMobileMenu()">Espacio Bienestar</a>
+        <a href="#bienestar" onclick="closeMobileMenu()" class="mobile-link-bienestar"><span>Espacio Bienestar</span><span class="nav-badge-new">Nuevo</span></a>
         <a href="#planes" onclick="closeMobileMenu()">Abonos y Precios</a>
         <a href="#preguntas" onclick="closeMobileMenu()">Preguntas Frecuentes</a>
       </nav>
@@ -3074,26 +3502,36 @@
           </div>
 
           <!-- 04 Victoria (SIN foto en hover preview por indicación del cliente) -->
-          <div class="reveal-row" role="button" tabindex="0"
+          <div class="reveal-row reveal-row-victoria" role="link" tabindex="0"
                data-img=""
                data-caption=""
-               onclick="openTurnosModal('')"
-               onkeydown="handleTurnosRowKey(event)">
+               onclick="navigateToEspacioBienestar(event)"
+               onkeydown="handleEspacioBienestarKey(event)">
             <div class="sede-main">
               <div class="sede-kicker">
-                <span>04 · Estudio Wellness</span>
-                <span class="sede-pill">San Fernando</span>
+                <span>04 · Adultos Mayores &amp; Estudio Exclusivo</span>
+                <span class="sede-pill sede-pill-satin">Victoria · Nuevo sitio</span>
               </div>
               <h3 class="sede-name">Espacio Bienestar Victoria</h3>
-              <p class="sede-info">Lanusse 818, Victoria · Pilates Reformer, Yoga Integral, Stretching y Adultos Mayores</p>
-              <div class="sede-links">
-                <span style="color: var(--muted);">Incluido en tu abono vigente con reserva previa</span>
+              <p class="sede-info">Lanusse 818, Victoria · Entrenamiento personalizado y rehabilitación física para adultos mayores</p>
+              <div class="victoria-mini-chips">
+                <span class="victoria-mini-chip">Máx. 3 personas por turno</span>
+                <span class="victoria-mini-chip">100% personalizado</span>
+                <span class="victoria-mini-chip">Lun a Vie (8-12 y 13-17 hs)</span>
+                <span class="victoria-mini-chip price">Desde $45.000 ($40.000 efvo.)</span>
+              </div>
+              <div class="sede-links" style="margin-top: 6px;">
                 <a class="sede-ig-link" href="https://www.instagram.com/ironsport.gym/" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">
                   Instagram @ironsport.gym ↗
                 </a>
               </div>
             </div>
-            <span class="sede-action">Reservar →</span>
+            <a href="https://realclub123.github.io/espacio-bienestar/"
+               class="sede-action sede-action-satin"
+               onclick="navigateToEspacioBienestar(event)">
+              <span>Conocer Espacio Bienestar</span>
+              <span class="eb-arrow" aria-hidden="true">→</span>
+            </a>
           </div>
 
           <!-- 05 Sala de Musculación -->
@@ -3138,98 +3576,71 @@
     </section>
 
     <!-- =================================================================
-         SECCIÓN 02 — ESPACIO BIENESTAR (#F5EFE6)
+         SECCIÓN 02 — ESPACIO BIENESTAR / ADULTOS MAYORES (PORTAL EXCLUSIVO)
     ================================================================= -->
-    <section id="bienestar" class="section section-bienestar">
+    <section id="bienestar" class="section section-bienestar" aria-labelledby="ebSectionTitle">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow eyebrow-light">02 / Lanusse 818 · Victoria (San Fernando)</p>
-          <div class="section-head-row" style="gap: 28px;">
-            <div>
-              <h2 class="section-title">Espacio Bienestar</h2>
-              <p class="section-subtitle" style="margin-top: 12px;">
-                Un estudio pensado para bajar el ritmo, fortalecer desde el control y cuidar tu cuerpo con atención cercana en grupos reducidos.
+        <div class="eb-showcase-card"
+             onclick="handleEbCardClick(event)">
+          <div class="eb-topbar">
+            <span class="eb-location-line">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              Lanusse 818, Victoria · San Fernando
+            </span>
+            <span class="eb-exclusive-tag">
+              <span class="eb-exclusive-dot" aria-hidden="true"></span>
+              Estudio exclusivo · Adultos Mayores
+            </span>
+          </div>
+
+          <div class="eb-layout">
+            <div class="eb-narrative">
+              <h2 id="ebSectionTitle" class="eb-headline">
+                Espacio Bienestar
+                <span class="eb-subheadline">Entrenamiento personalizado y rehabilitación física para adultos mayores</span>
+              </h2>
+
+              <p class="eb-lead">
+                Un ambiente sereno, cuidado y sin multitudes dentro de Real Club. Trabajamos fuerza segura, movilidad articular y equilibrio con acompañamiento profesional en cada turno fijo.
               </p>
+
+              <div class="eb-chips" aria-label="Características principales de Espacio Bienestar">
+                <span class="eb-chip">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  Máx. 3 personas por turno
+                </span>
+                <span class="eb-chip">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-4.3-8.5-8.2C2 9.8 3.8 6 7.5 6c2 0 3.5 1.1 4.5 2.5C13 7.1 14.5 6 16.5 6 20.2 6 22 9.8 20.5 12.8 18.5 16.7 12 21 12 21Z"/></svg>
+                  100% personalizado
+                </span>
+                <span class="eb-chip">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                  Lunes a Viernes (8-12 y 13-17 hs)
+                </span>
+              </div>
             </div>
-            <div class="bienestar-note" style="max-width: 410px;">
-              <span>
-                <strong>Incluido en tu abono vigente</strong> de Virreyes o Villa Adelina con <strong>reserva previa de turno</strong>.
-              </span>
+
+            <div class="eb-aside">
+              <div class="eb-price-box">
+                <span class="eb-price-kicker">Adelanto de valores</span>
+                <div class="eb-price-main">Planes desde <strong>$45.000</strong></div>
+                <span class="eb-price-cash">$40.000 en efectivo</span>
+              </div>
+
+              <a href="https://realclub123.github.io/espacio-bienestar/"
+                 class="eb-cta-btn"
+                 onclick="navigateToEspacioBienestar(event)">
+                <span>Conocer Espacio Bienestar</span>
+                <svg class="eb-cta-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+              <p class="eb-cta-hint">Ver frecuencias, horarios disponibles y reservar turno</p>
             </div>
           </div>
         </div>
 
-        <div class="wellness-grid">
-          <article class="wellness-card">
-            <div>
-              <div class="wellness-top">
-                <span class="wellness-num">01</span>
-                <div class="wellness-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="13" width="18" height="4" rx="1"/><path d="M5 17v2"/><path d="M19 17v2"/><path d="M7 13V9a2 2 0 0 1 2-2h6"/><circle cx="17" cy="9" r="2"/></svg>
-                </div>
-              </div>
-              <h3>Pilates Reformer</h3>
-              <p>Control postural, fuerza de core y alineación articular en camillas Reformer con seguimiento personalizado.</p>
-            </div>
-            <button type="button" class="wellness-link" onclick="openTurnosModal('Pilates Reformer')">
-              Consultar turnos →
-            </button>
-          </article>
-
-          <article class="wellness-card">
-            <div>
-              <div class="wellness-top">
-                <span class="wellness-num">02</span>
-                <div class="wellness-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M12 7v5"/><path d="M7 12c2.5-1.2 7.5-1.2 10 0"/><path d="M6 19c2-2.2 4-3.5 6-3.5s4 1.3 6 3.5"/></svg>
-                </div>
-              </div>
-              <h3>Yoga Integral</h3>
-              <p>Respiración consciente, flexibilidad progresiva y equilibrio físico-mental para reconectar con tu cuerpo.</p>
-            </div>
-            <button type="button" class="wellness-link" onclick="openTurnosModal('Yoga Integral')">
-              Consultar turnos →
-            </button>
-          </article>
-
-          <article class="wellness-card">
-            <div>
-              <div class="wellness-top">
-                <span class="wellness-num">03</span>
-                <div class="wellness-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18c4-1 7-4 9-9 1-2.5 3-4 7-4"/><path d="M4 12c3.5 0 6.5 2 8 6"/><circle cx="18" cy="5" r="1.5"/></svg>
-                </div>
-              </div>
-              <h3>Stretching</h3>
-              <p>Elongación profunda guiada para liberar tensiones, ganar movilidad articular y prevenir sobrecargas musculares.</p>
-            </div>
-            <button type="button" class="wellness-link" onclick="openTurnosModal('Stretching')">
-              Consultar turnos →
-            </button>
-          </article>
-
-          <article class="wellness-card">
-            <div>
-              <div class="wellness-top">
-                <span class="wellness-num">04</span>
-                <div class="wellness-icon" aria-hidden="true">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-4.3-8.5-8.2C2 9.8 3.8 6 7.5 6c2 0 3.5 1.1 4.5 2.5C13 7.1 14.5 6 16.5 6 20.2 6 22 9.8 20.5 12.8 18.5 16.7 12 21 12 21Z"/></svg>
-                </div>
-              </div>
-              <h3>Adultos Mayores</h3>
-              <p>Rehabilitación funcional, fuerza segura, equilibrio y autonomía acompañada a cada ritmo.</p>
-            </div>
-            <button type="button" class="wellness-link" onclick="openTurnosModal('Adultos Mayores')">
-              Consultar turnos →
-            </button>
-          </article>
-        </div>
-
-        <div class="bienestar-footer">
-          <span>Seguí las novedades y horarios del estudio en <a class="ig-light" href="https://www.instagram.com/ironsport.gym/" target="_blank" rel="noopener noreferrer">@ironsport.gym</a></span>
-          <button type="button" class="btn btn-dark" onclick="openTurnosModal('')">
-            Reservar turno en Victoria
-          </button>
+        <div class="eb-bottom-bar">
+          <span>Novedades del estudio en Instagram: <a class="ig-light" href="https://www.instagram.com/ironsport.gym/" target="_blank" rel="noopener noreferrer">@ironsport.gym</a></span>
+          <span>Atención con turno fijo reservado · Victoria, San Fernando</span>
         </div>
       </div>
     </section>
@@ -3574,6 +3985,8 @@
       <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm5.82 14.01c-.25.7-1.45 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.29-5.06-4.49-.15-.2-1.2-1.6-1.2-3.05s.76-2.16 1.03-2.46c.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.6.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.34.07.13.07.72-.18 1.42Z"/>
     </svg>
   </button>
+
+  <div id="ebExitVeil" class="eb-exit-veil" aria-hidden="true"></div>
 
   <!-- Toast -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
@@ -4374,6 +4787,56 @@
       window.addEventListener('scroll', updateFabVisibility, { passive: true });
       window.addEventListener('resize', updateFabVisibility, { passive: true });
       updateFabVisibility();
+
+      /* ---------------- NAVEGACIÓN FLUIDA A ESPACIO BIENESTAR ---------------- */
+      var ebUrl = 'https://realclub123.github.io/espacio-bienestar/';
+      var ebExitVeil = document.getElementById('ebExitVeil');
+      var ebNavigating = false;
+
+      window.addEventListener('pageshow', function () {
+        ebNavigating = false;
+        if (ebExitVeil) ebExitVeil.classList.remove('active');
+      });
+
+      window.navigateToEspacioBienestar = function navigateToEspacioBienestar(e) {
+        if (e) {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || (typeof e.button === 'number' && e.button !== 0)) {
+            return;
+          }
+          e.preventDefault();
+          e.stopPropagation();
+        }
+        if (ebNavigating) return;
+        ebNavigating = true;
+
+        var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReduced || !ebExitVeil) {
+          window.location.href = ebUrl;
+          return;
+        }
+
+        try {
+          var savedTheme = localStorage.getItem('rc-bienestar-theme');
+          ebExitVeil.classList.toggle('dark', savedTheme === 'dark');
+        } catch (err) {}
+
+        ebExitVeil.classList.add('active');
+        setTimeout(function () {
+          window.location.href = ebUrl;
+        }, 185);
+      };
+
+      window.handleEbCardClick = function handleEbCardClick(e) {
+        if (e.target && e.target.closest && e.target.closest('a, button')) return;
+        window.navigateToEspacioBienestar(e);
+      };
+
+      window.handleEspacioBienestarKey = function handleEspacioBienestarKey(e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          window.navigateToEspacioBienestar(null);
+        }
+      };
 
       /* Estado inicial de carrito */
       renderCartState();
